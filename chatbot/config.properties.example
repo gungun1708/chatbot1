@@ -1,0 +1,4 @@
+# Chatbot Configuration
+# Copy this file to config.properties and fill in your API key
+# Get your Gemini API Key from https://aistudio.google.com/
+API_KEY=YOUR_GEMINI_API_KEY_HERE
